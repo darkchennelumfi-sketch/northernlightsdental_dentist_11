@@ -70,7 +70,7 @@ export function Logo({
     <Link
       href="/"
       aria-label="Northern Lights Dental — home"
-      className={cn("group inline-flex items-center gap-3", className)}
+      className={cn("group inline-flex shrink-0 items-center gap-3 whitespace-nowrap", className)}
     >
       <AuroraMark
         id={id}

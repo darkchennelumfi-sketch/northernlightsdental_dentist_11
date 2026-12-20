@@ -124,7 +124,7 @@ export function SiteHeader() {
                     <button
                       type="button"
                       className={cn(
-                        "flex items-center gap-1 rounded-full px-3.5 py-2 text-sm font-semibold transition-colors",
+                        "flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-2 xl:px-3 text-sm font-semibold transition-colors",
                         isActive(pathname, item.href)
                           ? "text-ink"
                           : "text-ink/60 hover:text-ink",
@@ -192,7 +192,7 @@ export function SiteHeader() {
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    "relative rounded-full px-3.5 py-2 text-sm font-semibold transition-colors",
+                    "relative whitespace-nowrap rounded-full px-2 py-2 xl:px-3 text-sm font-semibold transition-colors",
                     isActive(pathname, item.href)
                       ? "text-ink"
                       : "text-ink/60 hover:text-ink",
@@ -210,7 +210,7 @@ export function SiteHeader() {
           <div className="flex items-center gap-3">
             <a
               href={site.phoneHref}
-              className="hidden items-center gap-2 text-sm font-semibold text-ink/70 transition-colors hover:text-ink xl:flex"
+              className="hidden items-center gap-2 whitespace-nowrap text-sm font-semibold text-ink/70 transition-colors hover:text-ink xl:flex"
             >
               <span className="flex h-8 w-8 items-center justify-center rounded-full bg-ink/[0.06]">
                 <Phone className="h-3.5 w-3.5" />

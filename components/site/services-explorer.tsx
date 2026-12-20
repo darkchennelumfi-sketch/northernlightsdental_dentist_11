@@ -68,7 +68,7 @@ export function ServicesExplorer({ services }: { services: Service[] }) {
       </div>
 
       <motion.div layout className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        <AnimatePresence mode="popLayout">
+        <AnimatePresence mode="popLayout" initial={false}>
           {filtered.map((service, index) => (
             <motion.div
               key={service.slug}
